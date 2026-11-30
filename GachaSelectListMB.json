@@ -8146,14 +8146,17 @@
   {
     "Id": 212,
     "IsIgnore": null,
-    "Memo": "カーミラ+仮",
+    "Memo": "冬ティリー+カーミラ+冬ソルティーナ+冬ルナリンド",
     "GachaSelectListType": "Destiny",
     "IsResetSelectedCharacter": false,
-    "StartTimeFixJST": "2026-11-30 16:30:00",
+    "StartTimeFixJST": "2026-11-30 15:00:00",
     "EndTimeFixJST": "2026-12-07 14:29:59",
     "OrderNumber": 212,
     "CharacterIdList": [
+      158,
       125,
+      107,
+      108,
       5,
       6,
       7,
@@ -8178,7 +8181,128 @@
       46
     ],
     "NewCharacterIdList": [
-      125
+      158,
+      125,
+      107,
+      108
+    ]
+  },
+  {
+    "Id": 213,
+    "IsIgnore": null,
+    "Memo": "冬ティリー+冬ソルティーナ+冬ルナリンド+仮",
+    "GachaSelectListType": "Destiny",
+    "IsResetSelectedCharacter": false,
+    "StartTimeFixJST": "2026-12-07 14:30:00",
+    "EndTimeFixJST": "2026-12-14 14:29:59",
+    "OrderNumber": 213,
+    "CharacterIdList": [
+      158,
+      107,
+      108,
+      5,
+      6,
+      7,
+      8,
+      10,
+      15,
+      16,
+      17,
+      18,
+      20,
+      25,
+      26,
+      27,
+      28,
+      29,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      46
+    ],
+    "NewCharacterIdList": [
+      158,
+      107,
+      108
+    ]
+  },
+  {
+    "Id": 214,
+    "IsIgnore": null,
+    "Memo": "冬ティリー+仮",
+    "GachaSelectListType": "Destiny",
+    "IsResetSelectedCharacter": false,
+    "StartTimeFixJST": "2026-12-14 16:30:00",
+    "EndTimeFixJST": "2026-12-21 14:29:59",
+    "OrderNumber": 214,
+    "CharacterIdList": [
+      158,
+      5,
+      6,
+      7,
+      8,
+      10,
+      15,
+      16,
+      17,
+      18,
+      20,
+      25,
+      26,
+      27,
+      28,
+      29,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      46
+    ],
+    "NewCharacterIdList": [
+      158
+    ]
+  },
+  {
+    "Id": 215,
+    "IsIgnore": null,
+    "Memo": "冬ティリー+仮",
+    "GachaSelectListType": "Destiny",
+    "IsResetSelectedCharacter": false,
+    "StartTimeFixJST": "2026-12-21 14:30:00",
+    "EndTimeFixJST": "2026-12-25 14:29:59",
+    "OrderNumber": 215,
+    "CharacterIdList": [
+      158,
+      5,
+      6,
+      7,
+      8,
+      10,
+      15,
+      16,
+      17,
+      18,
+      20,
+      25,
+      26,
+      27,
+      28,
+      29,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      46
+    ],
+    "NewCharacterIdList": [
+      158
     ]
   },
   {
@@ -9164,6 +9288,36 @@
     ]
   },
   {
+    "Id": 10470,
+    "IsIgnore": null,
+    "Memo": "星の導きガチャ メリア・カグヤ・セルリア・聖夜トロポン・ルシール・ミラ・ポプリ・聖夜アモール",
+    "GachaSelectListType": "StarsGuidance",
+    "IsResetSelectedCharacter": false,
+    "StartTimeFixJST": "2026-11-30 15:00:00",
+    "EndTimeFixJST": "2026-12-21 14:29:59",
+    "OrderNumber": 10470,
+    "CharacterIdList": [
+      86,
+      69,
+      79,
+      74,
+      89,
+      80,
+      115,
+      73
+    ],
+    "NewCharacterIdList": [
+      86,
+      69,
+      79,
+      74,
+      89,
+      80,
+      115,
+      73
+    ]
+  },
+  {
     "Id": 30001,
     "IsIgnore": null,
     "Memo": "選択水着サブリナ①+選択水着モーザ①+選択浴衣コルディ①（選択PUガチャ用）",
@@ -9206,6 +9360,21 @@
     "CharacterIdList": [
       84,
       85
+    ],
+    "NewCharacterIdList": null
+  },
+  {
+    "Id": 30004,
+    "IsIgnore": null,
+    "Memo": "冬ソルティーナ+冬ルナリンド（選択PUガチャ用）",
+    "GachaSelectListType": "SelectablePickUp",
+    "IsResetSelectedCharacter": false,
+    "StartTimeFixJST": "2026-11-30 15:00:00",
+    "EndTimeFixJST": "2026-12-14 14:29:59",
+    "OrderNumber": 30004,
+    "CharacterIdList": [
+      107,
+      108
     ],
     "NewCharacterIdList": null
   },
