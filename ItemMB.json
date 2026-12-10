@@ -6384,6 +6384,25 @@
     "SecondaryFrameNum": 0
   },
   {
+    "Id": 345,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカのアイテム",
+    "ItemType": "EventExchangePlaceItem",
+    "ItemId": 49,
+    "NameKey": "[ItemName345]",
+    "DisplayName": "[ItemDisplayName345]",
+    "DescriptionKey": "[ItemDescription345]",
+    "ItemRarityFlags": 64,
+    "SortOrder": 0,
+    "StartTime": "2026-12-14 00:00:00",
+    "EndTime": "2026-12-27 03:59:59",
+    "MaxItemCount": 0,
+    "IconId": 270,
+    "TransferSpotId": 69,
+    "SecondaryFrameType": "None",
+    "SecondaryFrameNum": 0
+  },
+  {
     "Id": 350,
     "IsIgnore": null,
     "Memo": "タイトルパネル_2026年冬",

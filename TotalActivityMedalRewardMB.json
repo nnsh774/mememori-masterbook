@@ -4433,5 +4433,74 @@
     "EndTime": "2026-12-10 03:59:59",
     "SortOrder": 0,
     "Value": 0
+  },
+  {
+    "Id": 10901,
+    "IsIgnore": null,
+    "Memo": "イベント_デイリーミッション1_冬ルスティカ",
+    "MissionGroupType": "DailyBonus",
+    "RequiredActivityMedalCount": 20,
+    "TimeServerIdList": null,
+    "ImageId": 0,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 5,
+          "ItemId": 49,
+          "ItemType": "EventExchangePlaceItem"
+        },
+        "RarityFlags": 0
+      }
+    ],
+    "StartTime": "2026-12-14 04:00:00",
+    "EndTime": "2026-12-24 03:59:59",
+    "SortOrder": 0,
+    "Value": 0
+  },
+  {
+    "Id": 10902,
+    "IsIgnore": null,
+    "Memo": "イベント_デイリーミッション3_冬ルスティカ",
+    "MissionGroupType": "DailyBonus",
+    "RequiredActivityMedalCount": 60,
+    "TimeServerIdList": null,
+    "ImageId": 0,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 5,
+          "ItemId": 49,
+          "ItemType": "EventExchangePlaceItem"
+        },
+        "RarityFlags": 0
+      }
+    ],
+    "StartTime": "2026-12-14 04:00:00",
+    "EndTime": "2026-12-24 03:59:59",
+    "SortOrder": 0,
+    "Value": 0
+  },
+  {
+    "Id": 10903,
+    "IsIgnore": null,
+    "Memo": "イベント_デイリーミッション5_冬ルスティカ",
+    "MissionGroupType": "DailyBonus",
+    "RequiredActivityMedalCount": 100,
+    "TimeServerIdList": null,
+    "ImageId": 0,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 10,
+          "ItemId": 49,
+          "ItemType": "EventExchangePlaceItem"
+        },
+        "RarityFlags": 0
+      }
+    ],
+    "StartTime": "2026-12-14 04:00:00",
+    "EndTime": "2026-12-24 03:59:59",
+    "SortOrder": 0,
+    "Value": 0
   }
 ]
