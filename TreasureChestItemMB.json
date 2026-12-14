@@ -4475,6 +4475,32 @@
     "FixItemList": null
   },
   {
+    "Id": 163,
+    "IsIgnore": null,
+    "Memo": "星灯のチケットケース",
+    "TreasureChestItemListType": "SelectItemList",
+    "LotteryRewardId": 0,
+    "SelectItemList": [
+      {
+        "SacredTreasureType": "None",
+        "SelectItem": {
+          "ItemCount": 3,
+          "ItemId": 10,
+          "ItemType": "GachaTicket"
+        }
+      },
+      {
+        "SacredTreasureType": "None",
+        "SelectItem": {
+          "ItemCount": 5,
+          "ItemId": 15,
+          "ItemType": "GachaTicket"
+        }
+      }
+    ],
+    "FixItemList": null
+  },
+  {
     "Id": 999,
     "IsIgnore": null,
     "Memo": "運命ガチャ毎回報酬（潜在宝珠50＋精錬水50）、本番データ（削除禁止）",

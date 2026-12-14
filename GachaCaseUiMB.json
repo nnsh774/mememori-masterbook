@@ -542,7 +542,7 @@
         "BannerLetterSpacing": 0.000000,
         "BannerLineSpacing": 0.500000,
         "BannerOutlineColor": "#6B687AFF",
-        "BannerPositionX": -45.000000,
+        "BannerPositionX": -51.000000,
         "BannerPositionY": 0.000000,
         "TitleFontSize": 45
       },
@@ -552,7 +552,7 @@
         "BannerLetterSpacing": 0.000000,
         "BannerLineSpacing": 1.000000,
         "BannerOutlineColor": "#6B687AFF",
-        "BannerPositionX": -45.000000,
+        "BannerPositionX": -51.000000,
         "BannerPositionY": 0.000000,
         "TitleFontSize": 45
       }
@@ -22202,6 +22202,166 @@
     "CeilingCountFormatKey": null
   },
   {
+    "Id": 276,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカキャラガチャ 12/14 16:30 ~ 01/06 14:29",
+    "BannerKey": "[GachaBanner50]",
+    "NameKey": "[GachaName50]",
+    "ExplanationKey": "[GachaExplanationID159]",
+    "PickUpCharacterId": 159,
+    "TitleColorType": "Yellow",
+    "GachaButtonMessageKey": null,
+    "HeaderItem1": {
+      "ItemCount": 1,
+      "ItemId": 1,
+      "ItemType": "CurrencyFree"
+    },
+    "HeaderItem2": null,
+    "HeaderItem3": null,
+    "IsLotteryViewShowBonusItem": true,
+    "CustomTextLayout": {
+      "jaJP": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 24,
+        "BannerLetterSpacing": -4.000000,
+        "BannerLineSpacing": 0.500000,
+        "BannerOutlineColor": "#8A3E2FFF",
+        "BannerPositionX": -46.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "enUS": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 22,
+        "BannerLetterSpacing": -0.500000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#8A3E2FFF",
+        "BannerPositionX": -39.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "koKR": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 23,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.900000,
+        "BannerOutlineColor": "#8A3E2FFF",
+        "BannerPositionX": -51.000000,
+        "BannerPositionY": 6.000000,
+        "TitleFontSize": 45
+      },
+      "zhTW": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 26,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#8A3E2FFF",
+        "BannerPositionX": -52.799999,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "zhCN": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 26,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 1.000000,
+        "BannerOutlineColor": "#8A3E2FFF",
+        "BannerPositionX": -51.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      }
+    },
+    "BannerImageNumber": 122,
+    "TimeFormatKey": "[GachaTimeFormat50]",
+    "EquipmentPictureBookTabIndex": 0,
+    "GachaBonusGaugeType": "SingleReset",
+    "DetailDialogHeadingKey": "[GachaDetailDialogHeadingNewAlt]",
+    "DetailDialogDetailKey": "[GachaDetailDialogDetailNewAlt]",
+    "DetailDialogNotesKey": "[GachaDetailDialogNotesNewAlt]",
+    "AddRewardItems": null,
+    "CeilingCountFormatKey": null
+  },
+  {
+    "Id": 277,
+    "IsIgnore": null,
+    "Memo": "リーベ復刻キャラガチャ 12/14 16:30 ~ 12/28 14:29",
+    "BannerKey": "[GachaBanner50]",
+    "NameKey": "[GachaName50]",
+    "ExplanationKey": "[GachaExplanationNormal]",
+    "PickUpCharacterId": 102,
+    "TitleColorType": "Yellow",
+    "GachaButtonMessageKey": null,
+    "HeaderItem1": {
+      "ItemCount": 1,
+      "ItemId": 1,
+      "ItemType": "CurrencyFree"
+    },
+    "HeaderItem2": null,
+    "HeaderItem3": null,
+    "IsLotteryViewShowBonusItem": true,
+    "CustomTextLayout": {
+      "jaJP": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 24,
+        "BannerLetterSpacing": -4.000000,
+        "BannerLineSpacing": 0.500000,
+        "BannerOutlineColor": "#635735FF",
+        "BannerPositionX": -46.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "enUS": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 22,
+        "BannerLetterSpacing": -0.500000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#635735FF",
+        "BannerPositionX": -39.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "koKR": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 23,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.900000,
+        "BannerOutlineColor": "#4D3E13FF",
+        "BannerPositionX": -51.000000,
+        "BannerPositionY": 6.000000,
+        "TitleFontSize": 45
+      },
+      "zhTW": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 26,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#635735FF",
+        "BannerPositionX": -52.799999,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "zhCN": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 26,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 1.000000,
+        "BannerOutlineColor": "#635735FF",
+        "BannerPositionX": -51.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      }
+    },
+    "BannerImageNumber": 87,
+    "TimeFormatKey": "[GachaTimeFormat50]",
+    "EquipmentPictureBookTabIndex": 0,
+    "GachaBonusGaugeType": "SingleReset",
+    "DetailDialogHeadingKey": "[GachaDetailDialogHeadingReturn]",
+    "DetailDialogDetailKey": "[GachaDetailDialogDetailReturn]",
+    "DetailDialogNotesKey": "[GachaDetailDialogNotesReturn]",
+    "AddRewardItems": null,
+    "CeilingCountFormatKey": null
+  },
+  {
     "Id": 10000,
     "IsIgnore": null,
     "Memo": "星の導きガチャ",
@@ -22620,6 +22780,170 @@
     "DetailDialogHeadingKey": "[GachaDetailDialogHeadingTicketSpecialSelectTBD]",
     "DetailDialogDetailKey": "[GachaDetailDialogDetailTicketSpecialSelect]",
     "DetailDialogNotesKey": "[GachaDetailDialogNotesTicketSpecialSelectTBD]",
+    "AddRewardItems": null,
+    "CeilingCountFormatKey": null
+  },
+  {
+    "Id": 50001,
+    "IsIgnore": null,
+    "Memo": "夜明けの灯ガチャ",
+    "BannerKey": "[GachaBannerRecycle]",
+    "NameKey": "[GachaNameRecycle]",
+    "ExplanationKey": "[GachaExplanationRecycle]",
+    "PickUpCharacterId": 0,
+    "TitleColorType": "GachaTitleColorType.UNKNOWN[9]",
+    "GachaButtonMessageKey": "[GachaButtonMessageRecycle]",
+    "HeaderItem1": {
+      "ItemCount": 1,
+      "ItemId": 1,
+      "ItemType": "ItemType.UNKNOWN[58]"
+    },
+    "HeaderItem2": null,
+    "HeaderItem3": null,
+    "IsLotteryViewShowBonusItem": true,
+    "CustomTextLayout": {
+      "jaJP": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 22,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#463E63FF",
+        "BannerPositionX": -36.000000,
+        "BannerPositionY": -3.000000,
+        "TitleFontSize": 45
+      },
+      "enUS": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 21,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#463E63FF",
+        "BannerPositionX": -38.000000,
+        "BannerPositionY": -2.000000,
+        "TitleFontSize": 45
+      },
+      "koKR": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 23,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.900000,
+        "BannerOutlineColor": "#463E63FF",
+        "BannerPositionX": -38.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "zhTW": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 22,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#463E63FF",
+        "BannerPositionX": -36.000000,
+        "BannerPositionY": -2.000000,
+        "TitleFontSize": 45
+      },
+      "zhCN": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 22,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 1.000000,
+        "BannerOutlineColor": "#463E63FF",
+        "BannerPositionX": -38.000000,
+        "BannerPositionY": -2.000000,
+        "TitleFontSize": 45
+      }
+    },
+    "BannerImageNumber": 50001,
+    "TimeFormatKey": "[GachaTimeFormat50]",
+    "EquipmentPictureBookTabIndex": 0,
+    "GachaBonusGaugeType": "SingleReset",
+    "DetailDialogHeadingKey": "[GachaDetailDailogHeadingRecycle]",
+    "DetailDialogDetailKey": "[GachaDetailDialogDetailRecycle]",
+    "DetailDialogNotesKey": "[GachaDetailDialogNotesRecycle]",
+    "AddRewardItems": null,
+    "CeilingCountFormatKey": null
+  },
+  {
+    "Id": 51001,
+    "IsIgnore": null,
+    "Memo": "侍女モニカキャラガチャ",
+    "BannerKey": "[GachaBannerCinder]",
+    "NameKey": "[GachaNameCinder]",
+    "ExplanationKey": "[GachaExplanationID142]",
+    "PickUpCharacterId": 142,
+    "TitleColorType": "Yellow",
+    "GachaButtonMessageKey": null,
+    "HeaderItem1": {
+      "ItemCount": 1,
+      "ItemId": 1,
+      "ItemType": "CurrencyFree"
+    },
+    "HeaderItem2": {
+      "ItemCount": 1,
+      "ItemId": 15,
+      "ItemType": "GachaTicket"
+    },
+    "HeaderItem3": null,
+    "IsLotteryViewShowBonusItem": true,
+    "CustomTextLayout": {
+      "jaJP": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 25,
+        "BannerLetterSpacing": -2.000000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#2D2A3AFF",
+        "BannerPositionX": -46.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "enUS": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 22,
+        "BannerLetterSpacing": -0.500000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#2D2A3AFF",
+        "BannerPositionX": -45.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "koKR": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 23,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.900000,
+        "BannerOutlineColor": "#2D2A3AFF",
+        "BannerPositionX": -51.000000,
+        "BannerPositionY": 6.000000,
+        "TitleFontSize": 45
+      },
+      "zhTW": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 26,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 0.600000,
+        "BannerOutlineColor": "#2D2A3AFF",
+        "BannerPositionX": -51.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      },
+      "zhCN": {
+        "BannerAlignment": 4,
+        "BannerFontSize": 26,
+        "BannerLetterSpacing": 0.000000,
+        "BannerLineSpacing": 1.000000,
+        "BannerOutlineColor": "#2D2A3AFF",
+        "BannerPositionX": -51.000000,
+        "BannerPositionY": 0.000000,
+        "TitleFontSize": 45
+      }
+    },
+    "BannerImageNumber": 115,
+    "TimeFormatKey": "[GachaTimeFormat50]",
+    "EquipmentPictureBookTabIndex": 0,
+    "GachaBonusGaugeType": "SingleReset",
+    "DetailDialogHeadingKey": "[GachaDetailDialogHeadingCinderAlt]",
+    "DetailDialogDetailKey": "[GachaDetailDialogDetailCinderAlt]",
+    "DetailDialogNotesKey": "[GachaDetailDialogNotesReturnAlt]",
     "AddRewardItems": null,
     "CeilingCountFormatKey": null
   }

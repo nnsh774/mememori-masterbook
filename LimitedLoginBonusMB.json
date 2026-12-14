@@ -350,5 +350,27 @@
     "CharacterImageX": 10.000000,
     "CharacterImageY": 0.000000,
     "CharacterImageSize": 665.599976
+  },
+  {
+    "Id": 17,
+    "IsIgnore": null,
+    "Memo": "2026-2027_ホリデーログインボーナス",
+    "StartTime": "2026-12-14 04:00:00",
+    "EndTime": "2027-01-27 03:59:59",
+    "DelayDays": 14,
+    "RewardListId": 17,
+    "CharacterImageId": 142,
+    "RewardBackgroundImageId": 3,
+    "SpecialRewardBackgroundImageId": 3,
+    "TitleTextKey": "[LimitedLoginBonusTitle]",
+    "AppealTextKey": "[LimitedLoginBonusAppeal1]",
+    "SpecialRewardAppealTextKey": "[LimitedLoginBonusSpecialRewardAppeal4]",
+    "SpecialRewardLabelTextColor": "#473D3BFF",
+    "SpecialRewardLabelTextOutlineColor": "#FFFFFFFF",
+    "SpecialRewardCountTextColor": "#473D3BFF",
+    "MypageIconDisplayLocationType": "MypageAndEventPortal",
+    "CharacterImageX": 10.000000,
+    "CharacterImageY": 0.000000,
+    "CharacterImageSize": 665.599976
   }
 ]

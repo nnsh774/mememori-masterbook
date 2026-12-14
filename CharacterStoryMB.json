@@ -15966,6 +15966,132 @@
     "RarityFlags": 512
   },
   {
+    "Id": 972,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ1",
+    "CharacterId": 142,
+    "EpisodeId": 1,
+    "Level": 0,
+    "TitleKey": "[CharacterStoryTitle1]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText14201]",
+    "RarityFlags": 8
+  },
+  {
+    "Id": 973,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ2",
+    "CharacterId": 142,
+    "EpisodeId": 2,
+    "Level": 10,
+    "TitleKey": "[CharacterStoryTitle2]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText14202]",
+    "RarityFlags": 16
+  },
+  {
+    "Id": 974,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ3",
+    "CharacterId": 142,
+    "EpisodeId": 3,
+    "Level": 20,
+    "TitleKey": "[CharacterStoryTitle3]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText14203]",
+    "RarityFlags": 32
+  },
+  {
+    "Id": 975,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ4",
+    "CharacterId": 142,
+    "EpisodeId": 4,
+    "Level": 40,
+    "TitleKey": "[CharacterStoryTitle4]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText14204]",
+    "RarityFlags": 64
+  },
+  {
+    "Id": 976,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ5",
+    "CharacterId": 142,
+    "EpisodeId": 5,
+    "Level": 60,
+    "TitleKey": "[CharacterStoryTitle5]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText14205]",
+    "RarityFlags": 128
+  },
+  {
+    "Id": 977,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ6",
+    "CharacterId": 142,
+    "EpisodeId": 6,
+    "Level": 80,
+    "TitleKey": "[CharacterStoryTitle6]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText14206]",
+    "RarityFlags": 256
+  },
+  {
+    "Id": 978,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ7",
+    "CharacterId": 142,
+    "EpisodeId": 7,
+    "Level": 100,
+    "TitleKey": "[CharacterStoryTitle7]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText14207]",
+    "RarityFlags": 512
+  },
+  {
     "Id": 1014,
     "IsIgnore": null,
     "Memo": "グィネヴィア1",
@@ -17223,6 +17349,132 @@
       }
     ],
     "TextKey": "[CharacterStoryText15807]",
+    "RarityFlags": 512
+  },
+  {
+    "Id": 1091,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ1",
+    "CharacterId": 159,
+    "EpisodeId": 1,
+    "Level": 0,
+    "TitleKey": "[CharacterStoryTitle1]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText15901]",
+    "RarityFlags": 8
+  },
+  {
+    "Id": 1092,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ2",
+    "CharacterId": 159,
+    "EpisodeId": 2,
+    "Level": 10,
+    "TitleKey": "[CharacterStoryTitle2]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText15902]",
+    "RarityFlags": 16
+  },
+  {
+    "Id": 1093,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ3",
+    "CharacterId": 159,
+    "EpisodeId": 3,
+    "Level": 20,
+    "TitleKey": "[CharacterStoryTitle3]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText15903]",
+    "RarityFlags": 32
+  },
+  {
+    "Id": 1094,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ4",
+    "CharacterId": 159,
+    "EpisodeId": 4,
+    "Level": 40,
+    "TitleKey": "[CharacterStoryTitle4]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText15904]",
+    "RarityFlags": 64
+  },
+  {
+    "Id": 1095,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ5",
+    "CharacterId": 159,
+    "EpisodeId": 5,
+    "Level": 60,
+    "TitleKey": "[CharacterStoryTitle5]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText15905]",
+    "RarityFlags": 128
+  },
+  {
+    "Id": 1096,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ6",
+    "CharacterId": 159,
+    "EpisodeId": 6,
+    "Level": 80,
+    "TitleKey": "[CharacterStoryTitle6]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText15906]",
+    "RarityFlags": 256
+  },
+  {
+    "Id": 1097,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ7",
+    "CharacterId": 159,
+    "EpisodeId": 7,
+    "Level": 100,
+    "TitleKey": "[CharacterStoryTitle7]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText15907]",
     "RarityFlags": 512
   }
 ]

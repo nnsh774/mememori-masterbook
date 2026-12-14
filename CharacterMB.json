@@ -6705,6 +6705,58 @@
     "EndTimeFixJST": "2100-12-31 23:59:59"
   },
   {
+    "Id": 142,
+    "IsIgnore": null,
+    "Memo": "侍女モニカ",
+    "NameKey": "[CharacterName142]",
+    "Name2Key": "[CharacterSubName142]",
+    "CharacterType": "ColorChange",
+    "ElementType": "ElementType.UNKNOWN[7]",
+    "JobFlags": 2,
+    "RarityFlags": 8,
+    "InitialBattleParameter": {
+      "AttackPower": -3,
+      "Avoidance": 5,
+      "Critical": 0,
+      "CriticalDamageEnhance": 0,
+      "CriticalResist": 0,
+      "DamageEnhance": 0,
+      "DamageReflect": 0,
+      "DebuffHit": 0,
+      "DebuffResist": 0,
+      "Defense": 10,
+      "DefensePenetration": 0,
+      "HP": -3,
+      "Hit": 0,
+      "HpDrain": 0,
+      "MagicCriticalDamageRelax": 0,
+      "MagicDamageRelax": 0,
+      "PhysicalCriticalDamageRelax": 0,
+      "PhysicalDamageRelax": 1,
+      "Speed": 3038
+    },
+    "BaseParameterCoefficient": {
+      "Energy": 97,
+      "Health": 71,
+      "Intelligence": 84,
+      "Muscle": 84
+    },
+    "BaseParameterGrossCoefficient": 336,
+    "NormalSkillId": 101,
+    "ActiveSkillIds": [
+      142001,
+      142002
+    ],
+    "PassiveSkillIds": [
+      142003,
+      142004
+    ],
+    "RequireFragmentCount": 60,
+    "ItemRarityFlags": 64,
+    "StartTimeFixJST": "2026-12-14 15:00:00",
+    "EndTimeFixJST": "2100-12-31 23:59:59"
+  },
+  {
     "Id": 148,
     "IsIgnore": null,
     "Memo": "グィネヴィア",
@@ -7224,6 +7276,110 @@
     "RequireFragmentCount": 60,
     "ItemRarityFlags": 64,
     "StartTimeFixJST": "2026-11-30 15:00:00",
+    "EndTimeFixJST": "2100-12-31 23:59:59"
+  },
+  {
+    "Id": 159,
+    "IsIgnore": null,
+    "Memo": "冬ルスティカ",
+    "NameKey": "[CharacterName159]",
+    "Name2Key": "[CharacterSubName159]",
+    "CharacterType": "ColorChange",
+    "ElementType": "Green",
+    "JobFlags": 2,
+    "RarityFlags": 8,
+    "InitialBattleParameter": {
+      "AttackPower": 0,
+      "Avoidance": 5,
+      "Critical": 1,
+      "CriticalDamageEnhance": 0,
+      "CriticalResist": 0,
+      "DamageEnhance": 0,
+      "DamageReflect": 0,
+      "DebuffHit": 0,
+      "DebuffResist": 0,
+      "Defense": 5,
+      "DefensePenetration": 0,
+      "HP": -1,
+      "Hit": 0,
+      "HpDrain": 0,
+      "MagicCriticalDamageRelax": 0,
+      "MagicDamageRelax": 0,
+      "PhysicalCriticalDamageRelax": 0,
+      "PhysicalDamageRelax": 0,
+      "Speed": 3087
+    },
+    "BaseParameterCoefficient": {
+      "Energy": 103,
+      "Health": 66,
+      "Intelligence": 82,
+      "Muscle": 83
+    },
+    "BaseParameterGrossCoefficient": 334,
+    "NormalSkillId": 101,
+    "ActiveSkillIds": [
+      159001,
+      159002
+    ],
+    "PassiveSkillIds": [
+      159003,
+      159004
+    ],
+    "RequireFragmentCount": 60,
+    "ItemRarityFlags": 64,
+    "StartTimeFixJST": "2026-12-14 15:00:00",
+    "EndTimeFixJST": "2100-12-31 23:59:59"
+  },
+  {
+    "Id": 160,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ",
+    "NameKey": "[CharacterName160]",
+    "Name2Key": "[CharacterSubName160]",
+    "CharacterType": "Qlipha",
+    "ElementType": "Light",
+    "JobFlags": 4,
+    "RarityFlags": 8,
+    "InitialBattleParameter": {
+      "AttackPower": 5,
+      "Avoidance": 0,
+      "Critical": 0,
+      "CriticalDamageEnhance": 0,
+      "CriticalResist": 0,
+      "DamageEnhance": 0,
+      "DamageReflect": 0,
+      "DebuffHit": 0,
+      "DebuffResist": 0,
+      "Defense": 7,
+      "DefensePenetration": 0,
+      "HP": 0,
+      "Hit": 1,
+      "HpDrain": 0,
+      "MagicCriticalDamageRelax": 0,
+      "MagicDamageRelax": 0,
+      "PhysicalCriticalDamageRelax": 0,
+      "PhysicalDamageRelax": -3,
+      "Speed": 2691
+    },
+    "BaseParameterCoefficient": {
+      "Energy": 78,
+      "Health": 75,
+      "Intelligence": 103,
+      "Muscle": 90
+    },
+    "BaseParameterGrossCoefficient": 346,
+    "NormalSkillId": 102,
+    "ActiveSkillIds": [
+      160001,
+      160002
+    ],
+    "PassiveSkillIds": [
+      160003,
+      160004
+    ],
+    "RequireFragmentCount": 60,
+    "ItemRarityFlags": 64,
+    "StartTimeFixJST": "2100-01-01 15:00:00",
     "EndTimeFixJST": "2100-12-31 23:59:59"
   }
 ]

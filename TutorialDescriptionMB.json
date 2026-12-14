@@ -760,6 +760,22 @@
     "ImageCharacterId": 0
   },
   {
+    "Id": 41,
+    "IsIgnore": null,
+    "Memo": "灯影ガチャ",
+    "PageInfo": [
+      {
+        "MainTextKey": "[TutorialDescriptionMainText66]",
+        "ImageId": 66
+      }
+    ],
+    "HelpId": 0,
+    "ImagePositionFormatType": "None",
+    "ImageItem1": null,
+    "ImageItem2": null,
+    "ImageCharacterId": 0
+  },
+  {
     "Id": 43,
     "IsIgnore": null,
     "Memo": "団結ミッション",
@@ -778,6 +794,22 @@
       }
     ],
     "HelpId": 7800,
+    "ImagePositionFormatType": "None",
+    "ImageItem1": null,
+    "ImageItem2": null,
+    "ImageCharacterId": 0
+  },
+  {
+    "Id": 44,
+    "IsIgnore": null,
+    "Memo": "夜明けの灯ガチャ",
+    "PageInfo": [
+      {
+        "MainTextKey": "[TutorialDescriptionMainText67]",
+        "ImageId": 67
+      }
+    ],
+    "HelpId": 0,
     "ImagePositionFormatType": "None",
     "ImageItem1": null,
     "ImageItem2": null,
@@ -984,30 +1016,6 @@
     "ImageCharacterId": 0
   },
   {
-    "Id": 4002,
-    "IsIgnore": null,
-    "Memo": "ギルドレイド_イベント_エレイン",
-    "PageInfo": [
-      {
-        "MainTextKey": "[TutorialDescriptionMainText39]",
-        "ImageId": 39
-      }
-    ],
-    "HelpId": 5010,
-    "ImagePositionFormatType": "GuildRaidEvent",
-    "ImageItem1": {
-      "ItemCount": 0,
-      "ItemId": 43,
-      "ItemType": "EventExchangePlaceItem"
-    },
-    "ImageItem2": {
-      "ItemCount": 0,
-      "ItemId": 1400,
-      "ItemType": "GachaTicket"
-    },
-    "ImageCharacterId": 140
-  },
-  {
     "Id": 4003,
     "IsIgnore": null,
     "Memo": "ギルドレイド_イベント_聖剣アルトリア",
@@ -1030,5 +1038,29 @@
       "ItemType": "TreasureChest"
     },
     "ImageCharacterId": 154
+  },
+  {
+    "Id": 4004,
+    "IsIgnore": null,
+    "Memo": "ギルドレイド_イベント_冬ルスティカ",
+    "PageInfo": [
+      {
+        "MainTextKey": "[TutorialDescriptionMainText39]",
+        "ImageId": 39
+      }
+    ],
+    "HelpId": 5010,
+    "ImagePositionFormatType": "GuildRaidEvent",
+    "ImageItem1": {
+      "ItemCount": 0,
+      "ItemId": 49,
+      "ItemType": "EventExchangePlaceItem"
+    },
+    "ImageItem2": {
+      "ItemCount": 0,
+      "ItemId": 28,
+      "ItemType": "TreasureChest"
+    },
+    "ImageCharacterId": 159
   }
 ]

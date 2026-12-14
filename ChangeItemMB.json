@@ -12365,5 +12365,37 @@
         "ItemType": "Gold"
       }
     ]
+  },
+  {
+    "Id": 789,
+    "IsIgnore": null,
+    "Memo": "灯属性キャラ_モニカ",
+    "ChangeItemType": "Sell",
+    "ItemType": "Character",
+    "ItemId": 142,
+    "NeedCount": 1,
+    "ChangeItems": [
+      {
+        "ItemCount": 60,
+        "ItemId": 1,
+        "ItemType": "ItemType.UNKNOWN[53]"
+      }
+    ]
+  },
+  {
+    "Id": 790,
+    "IsIgnore": null,
+    "Memo": "細片交換回数増加チケット",
+    "ChangeItemType": "ChangeItemType.UNKNOWN[2]",
+    "ItemType": "ItemType.UNKNOWN[55]",
+    "ItemId": 1,
+    "NeedCount": 1,
+    "ChangeItems": [
+      {
+        "ItemCount": 2,
+        "ItemId": 2,
+        "ItemType": "GachaTicket"
+      }
+    ]
   }
 ]
