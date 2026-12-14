@@ -390,5 +390,12 @@
     "Memo": "パネル_幻影の神殿天冥",
     "AchievementType": "LocalRaidVictory1UnitLightAndDarkType",
     "OpenCommandType": "LocalRaid"
+  },
+  {
+    "Id": 58,
+    "IsIgnore": null,
+    "Memo": "細片交換回数ミッション",
+    "AchievementType": "RecyclePointTradeCount",
+    "OpenCommandType": "GachaRecycle"
   }
 ]
