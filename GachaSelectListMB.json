@@ -8282,7 +8282,7 @@
   {
     "Id": 215,
     "IsIgnore": null,
-    "Memo": "冬ルスティカ+冬ティリー+リーベ+仮",
+    "Memo": "冬ルスティカ+冬ティリー+リヴェリア+リーベ",
     "GachaSelectListType": "Destiny",
     "IsResetSelectedCharacter": false,
     "StartTimeFixJST": "2026-12-21 14:30:00",
@@ -8291,6 +8291,7 @@
     "CharacterIdList": [
       159,
       158,
+      128,
       102,
       5,
       6,
@@ -8318,13 +8319,14 @@
     "NewCharacterIdList": [
       159,
       158,
+      128,
       102
     ]
   },
   {
     "Id": 216,
     "IsIgnore": null,
-    "Memo": "冬ルスティカ+リーベ+仮",
+    "Memo": "冬ルスティカ+リヴェリア+リーベ+仮",
     "GachaSelectListType": "Destiny",
     "IsResetSelectedCharacter": false,
     "StartTimeFixJST": "2026-12-25 16:30:00",
@@ -8332,6 +8334,7 @@
     "OrderNumber": 216,
     "CharacterIdList": [
       159,
+      128,
       102,
       5,
       6,
@@ -8358,13 +8361,14 @@
     ],
     "NewCharacterIdList": [
       159,
+      128,
       102
     ]
   },
   {
     "Id": 217,
     "IsIgnore": null,
-    "Memo": "冬ルスティカ+仮",
+    "Memo": "冬ルスティカ+リヴェリア+仮",
     "GachaSelectListType": "Destiny",
     "IsResetSelectedCharacter": false,
     "StartTimeFixJST": "2026-12-28 14:30:00",
@@ -8372,6 +8376,7 @@
     "OrderNumber": 217,
     "CharacterIdList": [
       159,
+      128,
       5,
       6,
       7,
@@ -8396,7 +8401,8 @@
       46
     ],
     "NewCharacterIdList": [
-      159
+      159,
+      128
     ]
   },
   {
@@ -9409,6 +9415,32 @@
       80,
       115,
       73
+    ]
+  },
+  {
+    "Id": 10480,
+    "IsIgnore": null,
+    "Memo": "星の導きガチャ ケルベロス・A.A.・シヴィ・ソフィア・レア・ウィーラ",
+    "GachaSelectListType": "StarsGuidance",
+    "IsResetSelectedCharacter": false,
+    "StartTimeFixJST": "2026-12-21 14:30:00",
+    "EndTimeFixJST": "2027-01-14 14:29:59",
+    "OrderNumber": 10480,
+    "CharacterIdList": [
+      43,
+      48,
+      52,
+      51,
+      55,
+      53
+    ],
+    "NewCharacterIdList": [
+      43,
+      48,
+      52,
+      51,
+      55,
+      53
     ]
   },
   {
