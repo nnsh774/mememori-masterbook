@@ -17476,5 +17476,131 @@
     ],
     "TextKey": "[CharacterStoryText15907]",
     "RarityFlags": 512
+  },
+  {
+    "Id": 1098,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ1",
+    "CharacterId": 160,
+    "EpisodeId": 1,
+    "Level": 0,
+    "TitleKey": "[CharacterStoryTitle1]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText16001]",
+    "RarityFlags": 8
+  },
+  {
+    "Id": 1099,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ2",
+    "CharacterId": 160,
+    "EpisodeId": 2,
+    "Level": 10,
+    "TitleKey": "[CharacterStoryTitle2]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText16002]",
+    "RarityFlags": 16
+  },
+  {
+    "Id": 1100,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ3",
+    "CharacterId": 160,
+    "EpisodeId": 3,
+    "Level": 20,
+    "TitleKey": "[CharacterStoryTitle3]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText16003]",
+    "RarityFlags": 32
+  },
+  {
+    "Id": 1101,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ4",
+    "CharacterId": 160,
+    "EpisodeId": 4,
+    "Level": 40,
+    "TitleKey": "[CharacterStoryTitle4]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText16004]",
+    "RarityFlags": 64
+  },
+  {
+    "Id": 1102,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ5",
+    "CharacterId": 160,
+    "EpisodeId": 5,
+    "Level": 60,
+    "TitleKey": "[CharacterStoryTitle5]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText16005]",
+    "RarityFlags": 128
+  },
+  {
+    "Id": 1103,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ6",
+    "CharacterId": 160,
+    "EpisodeId": 6,
+    "Level": 80,
+    "TitleKey": "[CharacterStoryTitle6]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText16006]",
+    "RarityFlags": 256
+  },
+  {
+    "Id": 1104,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ7",
+    "CharacterId": 160,
+    "EpisodeId": 7,
+    "Level": 100,
+    "TitleKey": "[CharacterStoryTitle7]",
+    "RewardItemList": [
+      {
+        "ItemCount": 20,
+        "ItemId": 1,
+        "ItemType": "CurrencyFree"
+      }
+    ],
+    "TextKey": "[CharacterStoryText16007]",
+    "RarityFlags": 512
   }
 ]

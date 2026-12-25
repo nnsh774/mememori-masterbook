@@ -6733,5 +6733,501 @@
     "ForceStartTime": "2026-11-19 04:00:00",
     "DelayDays": 10,
     "MypageIconDisplayLocationType": "EventPortalOnly"
+  },
+  {
+    "Id": 15,
+    "IsIgnore": null,
+    "Memo": "202612_エヌマ＆エリシュ",
+    "CampaignTitleKey": "[PanelMissionTitle15]",
+    "PanelMissionSheetInfoList": [
+      {
+        "BingoRewardInfoList": [
+          {
+            "BingoType": "UpperRow",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 20,
+                    "ItemId": 1,
+                    "ItemType": "TreasureChestKey"
+                  },
+                  {
+                    "ItemCount": 10,
+                    "ItemId": 28,
+                    "ItemType": "TreasureChest"
+                  },
+                  {
+                    "ItemCount": 1,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 20,
+                "ItemId": 1,
+                "ItemType": "TreasureChestKey"
+              },
+              {
+                "ItemCount": 10,
+                "ItemId": 28,
+                "ItemType": "TreasureChest"
+              },
+              {
+                "ItemCount": 1,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "CenterRow",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 2,
+                    "ItemId": 14,
+                    "ItemType": "QuestQuickTicket"
+                  },
+                  {
+                    "ItemCount": 1,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 2,
+                "ItemId": 14,
+                "ItemType": "QuestQuickTicket"
+              },
+              {
+                "ItemCount": 1,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "LowerRow",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 300,
+                    "ItemId": 1,
+                    "ItemType": "CurrencyFree"
+                  },
+                  {
+                    "ItemCount": 20,
+                    "ItemId": 27,
+                    "ItemType": "TreasureChest"
+                  },
+                  {
+                    "ItemCount": 1,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 300,
+                "ItemId": 1,
+                "ItemType": "CurrencyFree"
+              },
+              {
+                "ItemCount": 20,
+                "ItemId": 27,
+                "ItemType": "TreasureChest"
+              },
+              {
+                "ItemCount": 1,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "LeftColumn",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 300,
+                    "ItemId": 1,
+                    "ItemType": "CurrencyFree"
+                  },
+                  {
+                    "ItemCount": 1,
+                    "ItemId": 12,
+                    "ItemType": "QuestQuickTicket"
+                  },
+                  {
+                    "ItemCount": 1,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 300,
+                "ItemId": 1,
+                "ItemType": "CurrencyFree"
+              },
+              {
+                "ItemCount": 1,
+                "ItemId": 12,
+                "ItemType": "QuestQuickTicket"
+              },
+              {
+                "ItemCount": 1,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "CenterColumn",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 5,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 5,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "RightColumn",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 10,
+                    "ItemId": 2,
+                    "ItemType": "TreasureChestKey"
+                  },
+                  {
+                    "ItemCount": 10,
+                    "ItemId": 28,
+                    "ItemType": "TreasureChest"
+                  },
+                  {
+                    "ItemCount": 1,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 10,
+                "ItemId": 2,
+                "ItemType": "TreasureChestKey"
+              },
+              {
+                "ItemCount": 10,
+                "ItemId": 28,
+                "ItemType": "TreasureChest"
+              },
+              {
+                "ItemCount": 1,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          }
+        ],
+        "MissionIdList": [
+          2453,
+          2454,
+          2455,
+          2456,
+          2457,
+          2458,
+          2459,
+          2460,
+          2461
+        ],
+        "PanelMBId": 10030,
+        "SheetNo": 1,
+        "X": 0.000000,
+        "Y": 0.000000
+      },
+      {
+        "BingoRewardInfoList": [
+          {
+            "BingoType": "UpperRow",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 5,
+                    "ItemId": 3,
+                    "ItemType": "TreasureChestKey"
+                  },
+                  {
+                    "ItemCount": 10,
+                    "ItemId": 28,
+                    "ItemType": "TreasureChest"
+                  },
+                  {
+                    "ItemCount": 2,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 5,
+                "ItemId": 3,
+                "ItemType": "TreasureChestKey"
+              },
+              {
+                "ItemCount": 10,
+                "ItemId": 28,
+                "ItemType": "TreasureChest"
+              },
+              {
+                "ItemCount": 2,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "CenterRow",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 300,
+                    "ItemId": 1,
+                    "ItemType": "CurrencyFree"
+                  },
+                  {
+                    "ItemCount": 1,
+                    "ItemId": 12,
+                    "ItemType": "QuestQuickTicket"
+                  },
+                  {
+                    "ItemCount": 2,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 300,
+                "ItemId": 1,
+                "ItemType": "CurrencyFree"
+              },
+              {
+                "ItemCount": 1,
+                "ItemId": 12,
+                "ItemType": "QuestQuickTicket"
+              },
+              {
+                "ItemCount": 2,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "LowerRow",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 10,
+                    "ItemId": 6,
+                    "ItemType": "TreasureChest"
+                  },
+                  {
+                    "ItemCount": 2,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 10,
+                "ItemId": 6,
+                "ItemType": "TreasureChest"
+              },
+              {
+                "ItemCount": 2,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "LeftColumn",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 300,
+                    "ItemId": 1,
+                    "ItemType": "CurrencyFree"
+                  },
+                  {
+                    "ItemCount": 20,
+                    "ItemId": 27,
+                    "ItemType": "TreasureChest"
+                  },
+                  {
+                    "ItemCount": 2,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 300,
+                "ItemId": 1,
+                "ItemType": "CurrencyFree"
+              },
+              {
+                "ItemCount": 20,
+                "ItemId": 27,
+                "ItemType": "TreasureChest"
+              },
+              {
+                "ItemCount": 2,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          },
+          {
+            "BingoType": "CenterColumn",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 5,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  },
+                  {
+                    "ItemCount": 3,
+                    "ItemId": 2,
+                    "ItemType": "MatchlessSacredTreasureExpItem"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 5,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              },
+              {
+                "ItemCount": 3,
+                "ItemId": 2,
+                "ItemType": "MatchlessSacredTreasureExpItem"
+              }
+            ]
+          },
+          {
+            "BingoType": "RightColumn",
+            "RewardInfoList": [
+              {
+                "ClearQuestId": 0,
+                "QuestProgressItemList": [
+                  {
+                    "ItemCount": 2,
+                    "ItemId": 14,
+                    "ItemType": "QuestQuickTicket"
+                  },
+                  {
+                    "ItemCount": 2,
+                    "ItemId": 15,
+                    "ItemType": "GachaTicket"
+                  }
+                ]
+              }
+            ],
+            "RewardItemList": [
+              {
+                "ItemCount": 2,
+                "ItemId": 14,
+                "ItemType": "QuestQuickTicket"
+              },
+              {
+                "ItemCount": 2,
+                "ItemId": 15,
+                "ItemType": "GachaTicket"
+              }
+            ]
+          }
+        ],
+        "MissionIdList": [
+          2462,
+          2463,
+          2464,
+          2465,
+          2466,
+          2467,
+          2468,
+          2469,
+          2470
+        ],
+        "PanelMBId": 10031,
+        "SheetNo": 2,
+        "X": 0.000000,
+        "Y": 0.000000
+      }
+    ],
+    "StartEndTimeZoneType": "LocalStartLocalEnd",
+    "StartTime": "2026-12-25 04:00:00",
+    "EndTime": "2027-01-27 03:59:59",
+    "ForceStartTime": "2027-01-17 04:00:00",
+    "DelayDays": 10,
+    "MypageIconDisplayLocationType": "EventPortalOnly"
   }
 ]

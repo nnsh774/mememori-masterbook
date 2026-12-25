@@ -16346,5 +16346,138 @@
         "Value": 1000.000000
       }
     ]
+  },
+  {
+    "Id": 757,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュSSR180",
+    "CharacterId": 160,
+    "BaseParameterChangeInfoList": null,
+    "BattleParameterChangeInfoList": [
+      {
+        "BattleParameterType": "AttackPower",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 1200.000000
+      }
+    ]
+  },
+  {
+    "Id": 758,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュSSR200",
+    "CharacterId": 160,
+    "BaseParameterChangeInfoList": null,
+    "BattleParameterChangeInfoList": [
+      {
+        "BattleParameterType": "AttackPower",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 1300.000000
+      },
+      {
+        "BattleParameterType": "DamageEnhance",
+        "ChangeParameterType": "Addition",
+        "Value": 5000.000000
+      }
+    ]
+  },
+  {
+    "Id": 759,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュSSR220",
+    "CharacterId": 160,
+    "BaseParameterChangeInfoList": [
+      {
+        "BaseParameterType": "Intelligence",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 650.000000
+      }
+    ],
+    "BattleParameterChangeInfoList": [
+      {
+        "BattleParameterType": "AttackPower",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 1400.000000
+      },
+      {
+        "BattleParameterType": "DamageEnhance",
+        "ChangeParameterType": "Addition",
+        "Value": 5500.000000
+      }
+    ]
+  },
+  {
+    "Id": 760,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュSSR240",
+    "CharacterId": 160,
+    "BaseParameterChangeInfoList": [
+      {
+        "BaseParameterType": "Intelligence",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 700.000000
+      }
+    ],
+    "BattleParameterChangeInfoList": [
+      {
+        "BattleParameterType": "AttackPower",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 1500.000000
+      },
+      {
+        "BattleParameterType": "DamageEnhance",
+        "ChangeParameterType": "Addition",
+        "Value": 6000.000000
+      }
+    ]
+  },
+  {
+    "Id": 761,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュUR",
+    "CharacterId": 160,
+    "BaseParameterChangeInfoList": [
+      {
+        "BaseParameterType": "Intelligence",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 750.000000
+      }
+    ],
+    "BattleParameterChangeInfoList": [
+      {
+        "BattleParameterType": "AttackPower",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 1600.000000
+      },
+      {
+        "BattleParameterType": "DamageEnhance",
+        "ChangeParameterType": "Addition",
+        "Value": 6500.000000
+      }
+    ]
+  },
+  {
+    "Id": 762,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュLR",
+    "CharacterId": 160,
+    "BaseParameterChangeInfoList": [
+      {
+        "BaseParameterType": "Intelligence",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 800.000000
+      }
+    ],
+    "BattleParameterChangeInfoList": [
+      {
+        "BattleParameterType": "AttackPower",
+        "ChangeParameterType": "AdditionPercent",
+        "Value": 1800.000000
+      },
+      {
+        "BattleParameterType": "DamageEnhance",
+        "ChangeParameterType": "Addition",
+        "Value": 7000.000000
+      }
+    ]
   }
 ]

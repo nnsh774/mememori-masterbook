@@ -70334,6 +70334,786 @@
     ]
   },
   {
+    "Id": 2404,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2710階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2710,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2405,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2720階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2720,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2406,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2730階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2730,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2407,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2740階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2740,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2408,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2750階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2750,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2409,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2760階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2760,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2410,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2770階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2770,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2411,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2780階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2780,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2412,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2790階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2790,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2413,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2800階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2800,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2414,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2810階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2810,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2415,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2820階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2820,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2416,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2830階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2830,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2417,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2840階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2840,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2418,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2850階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2850,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2419,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2860階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2860,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2420,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2870階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2870,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2421,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2880階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2880,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2422,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2890階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2890,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2423,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2900階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2900,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2424,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2910階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2910,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2425,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2920階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2920,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2426,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2930階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2930,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2427,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2940階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2940,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2428,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2950階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2950,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2429,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2960階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2960,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2430,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2970階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2970,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2431,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2980階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2980,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2432,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で2990階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 2990,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2433,
+    "IsIgnore": null,
+    "Memo": "メイン_無窮の塔で3000階をクリアする",
+    "MissionType": "Main",
+    "OpeningPeriod": 0,
+    "NameKey": "[MissionNameMainTowerBattle]",
+    "DescriptionKey": "[OpenContentToast9]",
+    "TransitionDestination": "TowerBattle",
+    "AchievementType": "TowerBattleMaxClearFloor",
+    "RequireValue": 3000,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 24,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 250,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
     "Id": 2434,
     "IsIgnore": null,
     "Memo": "復帰_3000個クリスタルを獲得する",
@@ -70838,6 +71618,618 @@
           "ItemCount": 300,
           "ItemId": 1,
           "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2453,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_1日ログイン",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1165]",
+    "DescriptionKey": "",
+    "TransitionDestination": "None",
+    "AchievementType": "Login",
+    "RequireValue": 1,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 1,
+    "SortOrderB": 1,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1001,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 100,
+          "ItemId": 1,
+          "ItemType": "EquipmentReinforcementItem"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2454,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_洞窟でソーサラー3人以上で7回勝利",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1316]",
+    "DescriptionKey": null,
+    "TransitionDestination": "DungeonBattle",
+    "AchievementType": "DungeonBattleClear3UnitSorcererType",
+    "RequireValue": 7,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 2,
+    "SortOrderB": 2,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1002,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 30,
+          "ItemId": 4,
+          "ItemType": "ExchangePlaceItem"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2455,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_貢献メダル300枚",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1166]",
+    "DescriptionKey": null,
+    "TransitionDestination": "MissionDaily",
+    "AchievementType": "MissionTotalActivityAtPanelMission",
+    "RequireValue": 300,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 3,
+    "SortOrderB": 3,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1003,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 13,
+          "ItemType": "QuestQuickTicket"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2456,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_ギルドレイド5回",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1169]",
+    "DescriptionKey": null,
+    "TransitionDestination": "GuildRaid",
+    "AchievementType": "GuildGuildRaidChallengeCount",
+    "RequireValue": 5,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 4,
+    "SortOrderB": 4,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1004,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1,
+          "ItemType": "BossChallengeTicket"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2457,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_5日ログイン",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1167]",
+    "DescriptionKey": "",
+    "TransitionDestination": "None",
+    "AchievementType": "Login",
+    "RequireValue": 5,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 5,
+    "SortOrderB": 5,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1005,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 40,
+          "ItemId": 27,
+          "ItemType": "TreasureChest"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2458,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_高速バトル5回",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1168]",
+    "DescriptionKey": null,
+    "TransitionDestination": "AutoBattleQuick",
+    "AchievementType": "AutoBattleQuickCount",
+    "RequireValue": 5,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 6,
+    "SortOrderB": 6,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1006,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 100,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2459,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_フレンドポイントを30回送る",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1171]",
+    "DescriptionKey": null,
+    "TransitionDestination": "Friend",
+    "AchievementType": "FriendSendFriendPointCount",
+    "RequireValue": 30,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 7,
+    "SortOrderB": 7,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1007,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 200,
+          "ItemId": 1,
+          "ItemType": "FriendPoint"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2460,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_武具の強化レベルを30にする",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1317]",
+    "DescriptionKey": null,
+    "TransitionDestination": "CharacterList",
+    "AchievementType": "CharacterAllEquipmentReinforceMaxLevel",
+    "RequireValue": 30,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 8,
+    "SortOrderB": 8,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1008,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1,
+          "ItemType": "TowerBattleTicket"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2461,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート1_期間中キャラガチャ5回",
+    "MissionType": "PanelSheet1",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1173]",
+    "DescriptionKey": null,
+    "TransitionDestination": "Gacha",
+    "AchievementType": "GachaDrawCount",
+    "RequireValue": 5,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 9,
+    "SortOrderB": 9,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 1009,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 20,
+          "ItemId": 28,
+          "ItemType": "TreasureChest"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2462,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_貢献メダル600枚",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1174]",
+    "DescriptionKey": null,
+    "TransitionDestination": "MissionDaily",
+    "AchievementType": "MissionTotalActivityAtPanelMission",
+    "RequireValue": 600,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 10,
+    "SortOrderB": 10,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2001,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 30,
+          "ItemId": 4,
+          "ItemType": "ExchangePlaceItem"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2463,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_神殿で天または冥属性1人以上で10回勝利",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1179]",
+    "DescriptionKey": null,
+    "TransitionDestination": "LocalRaid",
+    "AchievementType": "LocalRaidVictory1UnitLightAndDarkType",
+    "RequireValue": 10,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 11,
+    "SortOrderB": 11,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2002,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 30,
+          "ItemId": 4,
+          "ItemType": "ExchangePlaceItem"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2464,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_期間中キャラガチャ20回",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1182]",
+    "DescriptionKey": null,
+    "TransitionDestination": "Gacha",
+    "AchievementType": "GachaDrawCount",
+    "RequireValue": 20,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 12,
+    "SortOrderB": 12,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2003,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 20,
+          "ItemId": 28,
+          "ItemType": "TreasureChest"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2465,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_高速バトル10回",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1177]",
+    "DescriptionKey": null,
+    "TransitionDestination": "AutoBattleQuick",
+    "AchievementType": "AutoBattleQuickCount",
+    "RequireValue": 10,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 13,
+    "SortOrderB": 13,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2004,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 40,
+          "ItemId": 27,
+          "ItemType": "TreasureChest"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2466,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_ギルドレイド20回",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1178]",
+    "DescriptionKey": null,
+    "TransitionDestination": "GuildRaid",
+    "AchievementType": "GuildGuildRaidChallengeCount",
+    "RequireValue": 20,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 14,
+    "SortOrderB": 14,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2005,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 200,
+          "ItemId": 1,
+          "ItemType": "CurrencyFree"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2467,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_7日ログイン",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1175]",
+    "DescriptionKey": null,
+    "TransitionDestination": "None",
+    "AchievementType": "Login",
+    "RequireValue": 7,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 15,
+    "SortOrderB": 15,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2006,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 13,
+          "ItemType": "QuestQuickTicket"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2468,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_神装強化10回",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1180]",
+    "DescriptionKey": null,
+    "TransitionDestination": "CharacterList",
+    "AchievementType": "CharacterEquipmentMergeCount",
+    "RequireValue": 10,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 16,
+    "SortOrderB": 16,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2007,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 3,
+          "ItemId": 1,
+          "ItemType": "BossChallengeTicket"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2469,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_ルーン合成20回",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1181]",
+    "DescriptionKey": null,
+    "TransitionDestination": "ItemBoxSphere",
+    "AchievementType": "EquipmentSphereComposeCount",
+    "RequireValue": 20,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 17,
+    "SortOrderB": 17,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2008,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 3,
+          "ItemId": 1,
+          "ItemType": "TowerBattleTicket"
+        },
+        "RarityFlags": 0
+      }
+    ]
+  },
+  {
+    "Id": 2470,
+    "IsIgnore": null,
+    "Memo": "パネル(汎用2枚版)_シート2_貢献メダル1000枚",
+    "MissionType": "PanelSheet2",
+    "OpeningPeriod": 0,
+    "NameKey": "[PanelMissionName1176]",
+    "DescriptionKey": null,
+    "TransitionDestination": "MissionDaily",
+    "AchievementType": "MissionTotalActivityAtPanelMission",
+    "RequireValue": 1000,
+    "StartTime": "2020-01-01 00:00:00",
+    "EndTime": "2100-01-01 00:00:00",
+    "SortOrderA": 18,
+    "SortOrderB": 18,
+    "RewardList": [
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 2009,
+          "ItemType": "UnlockPanelGridItem"
+        },
+        "RarityFlags": 0
+      },
+      {
+        "Item": {
+          "ItemCount": 1,
+          "ItemId": 13,
+          "ItemType": "QuestQuickTicket"
         },
         "RarityFlags": 0
       }

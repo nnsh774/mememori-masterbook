@@ -68357,6 +68357,23 @@
     "SortOrder": 21
   },
   {
+    "Id": 16080,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュ",
+    "CharacterId": 160,
+    "UnlockedVoiceButtonTextKey": "[CharacterDetailVoiceUnLockedText80]",
+    "SubtitleKey": null,
+    "CharacterVoiceCategory": "Other",
+    "UnlockCondition": "QuestClear",
+    "UnlockQuestId": 2700,
+    "Path": {
+      "TimelineType": "MyPageQlipha",
+      "TimelineId": 0,
+      "VoiceId": 0
+    },
+    "SortOrder": 800
+  },
+  {
     "Id": 16090,
     "IsIgnore": null,
     "Memo": "エヌマ＆エリシュ",

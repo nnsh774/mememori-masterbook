@@ -8326,13 +8326,14 @@
   {
     "Id": 216,
     "IsIgnore": null,
-    "Memo": "冬ルスティカ+リヴェリア+リーベ+仮",
+    "Memo": "エヌマ&エリシュ+冬ルスティカ+リヴェリア+リーベ",
     "GachaSelectListType": "Destiny",
     "IsResetSelectedCharacter": false,
-    "StartTimeFixJST": "2026-12-25 16:30:00",
+    "StartTimeFixJST": "2026-12-25 15:00:00",
     "EndTimeFixJST": "2026-12-28 14:29:59",
     "OrderNumber": 216,
     "CharacterIdList": [
+      160,
       159,
       128,
       102,
@@ -8360,6 +8361,7 @@
       46
     ],
     "NewCharacterIdList": [
+      160,
       159,
       128,
       102
@@ -8368,15 +8370,17 @@
   {
     "Id": 217,
     "IsIgnore": null,
-    "Memo": "冬ルスティカ+リヴェリア+仮",
+    "Memo": "エヌマ&エリシュ+冬ルスティカ+リヴェリア+春シズ",
     "GachaSelectListType": "Destiny",
     "IsResetSelectedCharacter": false,
     "StartTimeFixJST": "2026-12-28 14:30:00",
     "EndTimeFixJST": "2027-01-06 14:29:59",
     "OrderNumber": 217,
     "CharacterIdList": [
+      160,
       159,
       128,
+      112,
       5,
       6,
       7,
@@ -8401,8 +8405,50 @@
       46
     ],
     "NewCharacterIdList": [
+      160,
       159,
-      128
+      128,
+      112
+    ]
+  },
+  {
+    "Id": 218,
+    "IsIgnore": null,
+    "Memo": "エヌマ&エリシュ+春シズ+仮",
+    "GachaSelectListType": "Destiny",
+    "IsResetSelectedCharacter": false,
+    "StartTimeFixJST": "2027-01-06 14:30:00",
+    "EndTimeFixJST": "2027-01-14 14:29:59",
+    "OrderNumber": 218,
+    "CharacterIdList": [
+      160,
+      112,
+      5,
+      6,
+      7,
+      8,
+      10,
+      15,
+      16,
+      17,
+      18,
+      20,
+      25,
+      26,
+      27,
+      28,
+      29,
+      35,
+      36,
+      37,
+      38,
+      39,
+      41,
+      46
+    ],
+    "NewCharacterIdList": [
+      160,
+      112
     ]
   },
   {

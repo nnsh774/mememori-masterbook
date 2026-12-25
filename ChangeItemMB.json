@@ -12378,7 +12378,7 @@
       {
         "ItemCount": 60,
         "ItemId": 1,
-        "ItemType": "ItemType.UNKNOWN[53]"
+        "ItemType": "StarMaterial"
       }
     ]
   },
@@ -12386,13 +12386,29 @@
     "Id": 790,
     "IsIgnore": null,
     "Memo": "細片交換回数増加チケット",
-    "ChangeItemType": "ChangeItemType.UNKNOWN[2]",
-    "ItemType": "ItemType.UNKNOWN[55]",
+    "ChangeItemType": "RecyclePointTradeCountIncreaseTicket",
+    "ItemType": "FunctionTicket",
     "ItemId": 1,
     "NeedCount": 1,
     "ChangeItems": [
       {
         "ItemCount": 2,
+        "ItemId": 2,
+        "ItemType": "GachaTicket"
+      }
+    ]
+  },
+  {
+    "Id": 792,
+    "IsIgnore": null,
+    "Memo": "エヌマ＆エリシュガチャチケット",
+    "ChangeItemType": "Sell",
+    "ItemType": "GachaTicket",
+    "ItemId": 1600,
+    "NeedCount": 1,
+    "ChangeItems": [
+      {
+        "ItemCount": 1,
         "ItemId": 2,
         "ItemType": "GachaTicket"
       }
